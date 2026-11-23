@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anirban Roy — IT professional, Python and PHP developer, and MySQL enthusiast.">
+  <title>Anirban Roy — IT Professional & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">AR</span>
+        <span class="brand-status"><i></i> Available</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-cta" href="#contact">Let’s talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span>01</span> IT Professional & Developer</p>
+          <h1>I solve problems<br><em>through technology.</em></h1>
+          <p class="hero-intro">IT operations professional with hands-on experience in system administration, database management, networking support, and application development.</p>
+          <div class="hero-actions">
+            <a class="button button-primary magnetic" href="#projects">Explore work <span>↘</span></a>
+            <a class="text-link" href="#about">More about me <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Portrait artwork">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="portrait-frame">
+            <div class="portrait-grid"></div>
+            <div class="portrait-shape">
+              <div class="head"></div>
+              <div class="torso"></div>
+              <div class="face-line"></div>
+            </div>
+            <div class="scan-line"></div>
+            <div class="coordinate coord-top">27.1433° N</div>
+            <div class="coordinate coord-bottom">SYS / 2026</div>
+          </div>
+          <div class="floating-tag tag-one"><span>✦</span> Data driven</div>
+          <div class="floating-tag tag-two"><span>●</span> Always learning</div>
+        </div>
+      </div>
+
+      <div class="hero-footer reveal">
+        <div class="social-links">
+          <a href="mailto:anirbanroy4066@gmail.com" aria-label="Email">EM</a>
+          <a href="https://www.linkedin.com/in/anirban-roy457812654" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LN</a>
+          <a href="tel:+918101849210" aria-label="Phone">PH</a>
+        </div>
+        <div class="scroll-cue"><span>Scroll to discover</span><i></i></div>
+        <div class="location">Based in India <span>UTC +05:30</span></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-index reveal"><p class="eyebrow"><span>01</span> About</p></div>
+      <div class="about-copy reveal">
+        <h2>Turning technical challenges into <em>clear, reliable solutions.</em></h2>
+        <div class="about-details">
+          <p>I’m Anirban Roy, an IT professional with 1 year and 8 months of hands-on experience in IT operations, database management, and networking support at Haldiram Bhujiawala Ltd. I work across Python, PHP, MySQL, HTML, CSS, Microsoft Office, Google Sheets, and Power BI, and I’m passionate about transitioning into software development and data-driven roles.</p>
+          <a class="text-link" href="#contact">Start a conversation <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>02</span> Experience</p>
+        <h2>Where I’ve made<br><em>an impact.</em></h2>
+      </div>
+      <div class="timeline reveal">
+        <article class="timeline-item">
+          <p class="timeline-date">March 2024 — November 2025</p>
+          <div>
+            <h3>IT Department — Operations & Support</h3>
+            <p class="timeline-place">Haldiram Bhujiawala Ltd.</p>
+            <p class="timeline-description">Handled daily IT operations including system maintenance, database management, basic network support, technical support for staff, and efficient resolution of hardware and software issues.</p>
+          </div>
+          <span class="timeline-index">01</span>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date">Internship</p>
+          <div>
+            <h3>Web Development Intern</h3>
+            <p class="timeline-place">Internshala</p>
+            <p class="timeline-description">Completed practical web development learning and project-based training focused on building web experiences.</p>
+          </div>
+          <span class="timeline-index">02</span>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date">Internship</p>
+          <div>
+            <h3>Machine Learning Intern</h3>
+            <p class="timeline-place">Alien Brains Education</p>
+            <p class="timeline-description">Built practical experience with machine learning concepts, Python, and data-focused problem solving through internship training.</p>
+          </div>
+          <span class="timeline-index">03</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="education section" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>03</span> Education</p>
+        <h2>Learning that shapes<br><em>the way I think.</em></h2>
+      </div>
+      <div class="education-grid reveal">
+        <article class="education-card">
+          <span class="education-icon">✳</span>
+          <p class="education-date">2022</p>
+          <h3>Bachelor of Computer Application (BCA)</h3>
+          <p class="education-place">Vivekananda Mahavidyalaya Haripal</p>
+          <p class="education-detail">Percentage: 73.16%</p>
+        </article>
+        <article class="education-card">
+          <span class="education-icon">✳</span>
+          <p class="education-date">2019</p>
+          <h3>WBCHSE — Higher Secondary (12th)</h3>
+          <p class="education-place">Dwarhatta Rajeswari Institution</p>
+          <p class="education-detail">Percentage: 77.60%</p>
+        </article>
+        <article class="education-card">
+          <span class="education-icon">✳</span>
+          <p class="education-date">2017</p>
+          <h3>WBBSE — Secondary (10th)</h3>
+          <p class="education-place">Dwarhatta Rajeswari Institution</p>
+          <p class="education-detail">Percentage: 55.43%</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>04</span> Capabilities</p>
+        <h2>My creative toolkit.</h2>
+      </div>
+      <div class="skill-list reveal">
+        <article><span>01</span><h3>Programming</h3><p>Python · PHP · Java</p><i>↗</i></article>
+        <article><span>02</span><h3>Web Technologies</h3><p>HTML · CSS · Bootstrap · JavaScript</p><i>↗</i></article>
+        <article><span>03</span><h3>Databases</h3><p>MySQL · PostgreSQL · Database Management</p><i>↗</i></article>
+        <article><span>04</span><h3>Data & Productivity</h3><p>Microsoft Excel · Google Sheets · Power BI · Microsoft Office</p><i>↗</i></article>
+      </div>
+    </section>
+
+    <section class="work section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span>05</span> Selected projects</p>
+        <h2>Built with purpose.<br><em>Designed to be remembered.</em></h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project project-large reveal tilt-card">
+          <a href="#projects" aria-label="View Decision Review System project">
+            <div class="project-art art-finance">
+              <div class="browser-frame">
+                <div class="browser-bar"><i></i><i></i><i></i></div>
+                <div class="dashboard">
+                  <aside><b>DRS</b><span></span><span></span><span></span></aside>
+                  <div class="dashboard-main">
+                    <small>Python application</small>
+                    <strong>Decision Review</strong>
+                    <div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div><p>Python / HTML / CSS</p><h3>Decision Review System</h3></div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project reveal tilt-card">
+          <a href="#projects" aria-label="View PG Life project">
+            <div class="project-art art-aether">
+              <div class="aether-orb"><i></i></div>
+              <div class="aether-ring"></div>
+              <span>PG LIFE</span>
+            </div>
+            <div class="project-info">
+              <div><p>PHP / Bootstrap / MySQL</p><h3>PG Life</h3></div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </article>
+
+        <article class="project reveal tilt-card">
+          <a href="#projects" aria-label="View Garment Worker Productivity project">
+            <div class="project-art art-forma">
+              <div class="forma-card">
+                <span>ML ANALYSIS</span>
+                <strong>Garment Worker<br>Productivity.</strong>
+                <div class="forma-object"></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div><p>Machine Learning / Python / Web</p><h3>Garment Worker Productivity</h3></div>
+              <span class="project-arrow">↗</span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-copy reveal">
+        <p class="eyebrow"><span>05</span> Contact</p>
+        <h2>Have an opportunity?<br><em>Let’s start a conversation.</em></h2>
+        <p class="hero-intro">
+          <a href="mailto:anirbanroy4066@gmail.com">anirbanroy4066@gmail.com</a><br>
+          <a href="tel:+918101849210">+91 81018 49210</a><br>
+          <a href="https://www.linkedin.com/in/anirban-roy457812654" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        </p>
+      </div>
+      <form class="contact-form reveal" id="contact-form">
+        <label><span>Your name</span><input type="text" name="name" placeholder="Your name" required></label>
+        <label><span>Email address</span><input type="email" name="email" placeholder="you@example.com" required></label>
+        <label><span>Tell me about the project</span><textarea name="message" rows="3" placeholder="A few details..." required></textarea></label>
+        <button class="button button-primary magnetic" type="submit">Send transmission <span>↗</span></button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home"><span class="brand-mark">AR</span></a>
+    <p>© 2026 Anirban Roy</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
